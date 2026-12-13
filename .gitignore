@@ -1,0 +1,7 @@
+# Compiled Java output
+out/
+out-practice/
+*.class
+
+# macOS
+.DS_Store
